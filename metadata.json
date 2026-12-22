@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Tractor Farming Simulator 3D",
+  "description": "Realistic 3D Pakistani farming simulator featuring a detailed Al-Ghazi New Holland tractor, Al-Qasim seed drill rotavator, terraced hillside village, dynamic soil tilling shaders, diesel physics, and smooth mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
